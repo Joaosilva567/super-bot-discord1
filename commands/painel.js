@@ -1,0 +1,1 @@
+module.exports={name:'painel',async execute(m){m.reply({content:'🤖 **BLACKBOX AI**\n```\n💰 !daily !balance\n🛡️ !kick !ban !clear\n🧹 !userinfo !ping\n🎲 !8ball !coinflip\n🚫 Anti-Spam ativo\n```'})}}
